@@ -1,13 +1,15 @@
 {
   "version": 73,
-  "semantic_version": "0.1.44",
+  "semantic_version": "0.1.45",
   "notes": [
-    "Виправлено для нового Chrome 158: майнер знову сам відновлює підключення до Twitch і не зупиняє збір."
+    "Новий вигляд: банер зі скринею нагород, заокруглені кнопки, чіткі іконки соцмереж.",
+    "Замість білих квадратів — акуратна плитка, поки картинка нагороди не завантажилась.",
+    "Кнопка останніх отриманих нагород знову в правій панелі, коли збору немає."
   ],
-  "important": true,
+  "important": false,
   "installer": {
-    "url": "https://github.com/lazerok07/wot-drops-miner-updates/releases/download/v0.1.44/Lazerok07-WoT-Drops-Setup-v0.1.44.exe",
-    "sha256": "0eea67aa4095c0556f03c3f601a007805175e99c1560bd3ed074497d504b54e2",
-    "size": 29505536
+    "url": "https://github.com/lazerok07/wot-drops-miner-updates/releases/download/v0.1.45/Lazerok07-WoT-Drops-Setup-v0.1.45.exe",
+    "sha256": "ae06dd6d82fbb9cdb6f7b87c0d5edb11df3ed4f6a215ce64ee9d11ecb924ce32",
+    "size": 28026368
   }
 }
