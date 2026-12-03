@@ -1,15 +1,15 @@
 {
   "version": 73,
-  "semantic_version": "0.1.45",
+  "semantic_version": "0.1.46",
   "notes": [
-    "Новий вигляд: банер зі скринею нагород, заокруглені кнопки, чіткі іконки соцмереж.",
-    "Замість білих квадратів — акуратна плитка, поки картинка нагороди не завантажилась.",
-    "Кнопка останніх отриманих нагород знову в правій панелі, коли збору немає."
+    "Якщо вхід у Twitch злетів, майнер одразу каже про це й пропонує увійти знову — без довгого тихого очікування.",
+    "Після закриття вікна входу видно «Перевіряємо вхід…» — зачекай до хвилини.",
+    "Дані браузера майнера тепер зберігаються в папці програми, тож вхід не губиться."
   ],
-  "important": false,
+  "important": true,
   "installer": {
-    "url": "https://github.com/lazerok07/wot-drops-miner-updates/releases/download/v0.1.45/Lazerok07-WoT-Drops-Setup-v0.1.45.exe",
-    "sha256": "ae06dd6d82fbb9cdb6f7b87c0d5edb11df3ed4f6a215ce64ee9d11ecb924ce32",
-    "size": 28026368
+    "url": "https://github.com/lazerok07/wot-drops-miner-updates/releases/download/v0.1.46/Lazerok07-WoT-Drops-Setup-v0.1.46.exe",
+    "sha256": "575001b6658369026c7362e817032571c81ed3d49f5d1c7841c5fcadb2e362dd",
+    "size": 28027904
   }
 }
