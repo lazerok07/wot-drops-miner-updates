@@ -1,10 +1,11 @@
 {
-  "version": 153,
-  "displayVersion": "0.0.47",
+  "version": 154,
+  "displayVersion": "0.0.48",
   "notes": [
-    "HangMan 3.1.01 (Aslain): будь-яку карту гри можна зробити ангаром — вибір прямо з міні-карти; описи карт додано."
+    "Новий мод «Автоповернення й пресети Lazerok07» (LazerMods) замість Auto Equipment Return (Z4imon), вибір переноситься сам. Обладнання повертається на танк при його виборі; ручне зняття на вибраному танку поважається. Під слотами в ангарі…",
+    "Ангари HangMan: 10 нових і 18 оновлених (з Aslain), разом 37. Старі файли ангарів прибираються під час оновлення."
   ],
   "download": "https://t.me/lazerok07/1599",
-  "file": "https://github.com/lazerok07/wot-drops-miner-updates/releases/download/modpack-0.0.47/Lazerok07-Modpack-Setup-2.4.1-0.0.47.exe",
-  "sha256": "C0A756EAC29202DC2204BD6F81D113BFFA36F63E3B2DA5631C1303DF99DF2FA9"
+  "file": "https://github.com/lazerok07/wot-drops-miner-updates/releases/download/modpack-0.0.48/Lazerok07-Modpack-Setup-2.4.2.1-0.0.48.exe",
+  "sha256": "4F740FDB584122D80018BEE0696DFDD93674C05F1771A8EBFD0C75B76E168F0F"
 }
