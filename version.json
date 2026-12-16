@@ -1,14 +1,13 @@
 {
   "version": 73,
-  "semantic_version": "0.1.48",
+  "semantic_version": "0.1.49",
   "notes": [
-    "Майнер правильно бачить версію модпаку LazerMods у гравців зі Steam.",
-    "Спокійніший вигляд вікна: менше золота, простіший нижній рядок, банер без картинки."
+    "Майнер більше не зупиняється, коли Twitch тимчасово не віддає дані кампаній, — повторює перевірку пізніше."
   ],
   "important": false,
   "installer": {
-    "url": "https://github.com/lazerok07/wot-drops-miner-updates/releases/download/v0.1.48/Lazerok07-WoT-Drops-Setup-v0.1.48.exe",
-    "sha256": "ff691bb9c5efb7d3e1dabfbdddf53fc27577d461a6e1505b80203a72a49b6d02",
-    "size": 28058624
+    "url": "https://github.com/lazerok07/wot-drops-miner-updates/releases/download/v0.1.49/Lazerok07-WoT-Drops-Setup-v0.1.49.exe",
+    "sha256": "335df8ffb518a43b0b3cfd609dd33ca73443df46d3fb96740260d6d69f4728bc",
+    "size": 28059136
   }
 }
