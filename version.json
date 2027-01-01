@@ -1,13 +1,16 @@
 {
   "version": 73,
-  "semantic_version": "0.1.49",
+  "semantic_version": "0.1.50",
   "notes": [
-    "Майнер більше не зупиняється, коли Twitch тимчасово не віддає дані кампаній, — повторює перевірку пізніше."
+    "Майнер більше не падає з «Settings error», якщо файл налаштувань пошкодився (наприклад, ПК вимкнувся під час запису).",
+    "Додані акаунти запускаються в треї разом із головним, також після перезавантаження ПК.",
+    "Вимкнення ПК після дропсів не спрацює, поки Twitch віддає неповні дані.",
+    "Налаштування відкриваються швидше; головне вікно спокійніше, відсотки цілі."
   ],
   "important": false,
   "installer": {
-    "url": "https://github.com/lazerok07/wot-drops-miner-updates/releases/download/v0.1.49/Lazerok07-WoT-Drops-Setup-v0.1.49.exe",
-    "sha256": "335df8ffb518a43b0b3cfd609dd33ca73443df46d3fb96740260d6d69f4728bc",
-    "size": 28059136
+    "url": "https://github.com/lazerok07/wot-drops-miner-updates/releases/download/v0.1.50/Lazerok07-WoT-Drops-Setup-v0.1.50.exe",
+    "sha256": "0d7113ab3e966561df8fa5c3c0ae3eada9991be1b4744bd6223cfd57456f2b2d",
+    "size": 28062208
   }
 }
