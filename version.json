@@ -1,13 +1,14 @@
 {
   "version": 73,
-  "semantic_version": "0.1.51",
+  "semantic_version": "0.1.52",
   "notes": [
-    "Подвійний клік по Uninstall.exe тепер видаляє програму, а не відкриває встановлення."
+    "Дропси зі значками та емоціями тепер збираються самі — галочку в налаштуваннях вмикати не треба.",
+    "Виправлено: для таких кампаній більше не з’являється помилковий напис «Потрібна прив’язка WoT»."
   ],
   "important": false,
   "installer": {
-    "url": "https://github.com/lazerok07/wot-drops-miner-updates/releases/download/v0.1.51/Lazerok07-WoT-Drops-Setup-v0.1.51.exe",
-    "sha256": "6ad74cb4ef0822882a131b292f6787a227b96507ef38af790a46e63ff7a0d020",
+    "url": "https://github.com/lazerok07/wot-drops-miner-updates/releases/download/v0.1.52/Lazerok07-WoT-Drops-Setup-v0.1.52.exe",
+    "sha256": "a6762026619fab4b7db7422614793345f6bac78fdce0f48afcbae56558ee583c",
     "size": 28061184
   }
 }
